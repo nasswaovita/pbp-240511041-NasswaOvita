@@ -193,9 +193,9 @@ export default function App() {
   return (
     <div className="dashboard-shell">
       <aside className="sidebar">
-        <div className="sidebar-brand">
+      <div className="sidebar-brand">
           <h2>KOSDIGITAL</h2>
-          <span className="brand-eyebrow">EST. 2024</span>
+          <span className="brand-eyebrow">MANAJEMEN KOS</span>
         </div>
 
         <nav className="sidebar-menu">
